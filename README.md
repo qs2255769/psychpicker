@@ -54,7 +54,7 @@ No pip. No setup. Zero dependencies — pure Python standard library only.
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/psychpicker.git
+git clone github.com/qs2255769/psychpicker.git
 
 # Enter folder
 cd psychpicker
