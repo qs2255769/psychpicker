@@ -1,0 +1,23 @@
+# Output files
+psychology_selected.txt
+*.output.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test files (keep examples/ only)
+test_*.txt
+temp_*.txt
